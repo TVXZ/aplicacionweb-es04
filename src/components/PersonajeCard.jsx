@@ -16,7 +16,7 @@ const PersonajeCard = ({ personaje, alSeleccionar }) => {
           className="btn btn-outline-warning w-100 mt-3 fw-bold" 
           onClick={() => alSeleccionar(personaje)}
         >
-          Más información
+          
         </button>
       </div>
     </div>
